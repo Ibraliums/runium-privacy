@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runium — Politique de confidentialité</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1.2rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 2px solid #FC4C02; padding-bottom: .3rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ccc; padding: .5rem .7rem; text-align: left; vertical-align: top; font-size: .95rem; }
+  th { background: #f4f4f4; }
+  .note { background: #fff4ec; border-left: 4px solid #FC4C02; padding: .8rem 1rem; }
+  code { background: #f0f0f0; padding: 0 .3rem; border-radius: 4px; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Politique de confidentialité — Runium</h1>
+<p><strong>Dernière mise à jour :</strong> 1<sup>er</sup> décembre 2026 &nbsp;•&nbsp; <strong>Éditeur :</strong> Ibralium — application <strong>Runium</strong> (package <code>com.ibralium.runium</code>), version 1.0.0.</p>
+
+<div class="note">
+<strong>En résumé :</strong> Runium est une application de suivi sportif <strong>100&nbsp;% hors-ligne</strong>. Tes données (parcours GPS, fréquence cardiaque, sorties, réglages) restent <strong>sur ton appareil uniquement</strong>. Il n'y a <strong>aucun compte, aucun serveur, aucune publicité, aucun pistage, aucun SDK d'analytics</strong>. L'application ne contacte Internet que pour télécharger des tuiles de carte (OpenStreetMap) et, si tu actives l'alignement sur les routes sans données locales, des données cartographiques publiques (Overpass) ou de l'itinéraire (OSRM) — jamais tes données personnelles complètes. Le partage de courses (GPX, image) se fait uniquement via le partage système de ton choix, à ton initiative.
+</div>
+
+<h2>1. Responsable du traitement</h2>
+<p>L'éditeur de l'application Runium («&nbsp;nous&nbsp;») est le responsable du traitement des données personnelles au sens du RGPD (UE 2016/679) et de la loi belge du 30 juillet 2018 relative à la protection des personnes physiques à l'égard des traitements de données à caractère personnel.</p>
+<p><strong>Contact :</strong> <code>[ADRESSE E-MAIL DE CONTACT À COMPLÉTER — ex. privacy@ibralium.app]</code> (à remplacer avant publication).</p>
+
+<h2>2. Données traitées et finalités</h2>
+<p>Toutes les données ci-dessous sont stockées <strong>localement sur ton appareil</strong> (base SQLite chiffrée au niveau du système d'exploitation, dossier privé de l'application) et ne sont jamais transmises à l'éditeur.</p>
+
+<table>
+<tr><th>Catégorie de données</th><th>Exemples</th><th>Finalité</th><th>Base légale</th></tr>
+<tr><td><strong>Données de localisation</strong></td><td>Coordonnées GPS (latitude, longitude, altitude), précision, vitesse, cap, horodatage de chaque point de trace</td><td>Enregistrer tes sorties, afficher le parcours sur la carte, calculer distance/allure/dénivelé, export GPX, fantômes, segments, heatmap personnelle</td><td>Exécution du contrat (service demandé) — consentement pour la localisation</td></tr>
+<tr><td><strong>Données de santé / activité physique</strong></td><td>Fréquence cardiaque (capteur Bluetooth appairé), cadence (capteurs de mouvement de l'appareil), durée, distance, D+/D−</td><td>Afficher et enregistrer les métriques de ta sortie</td><td>Consentement explicite (données de santé, art. 9 RGPD)</td></tr>
+<tr><td><strong>Contenu créé par toi</strong></td><td>Notes/noms de courses, réglages, zones de confidentialité, profils de sport, programmes d'entraînement, fantômes, segments et records locaux</td><td>Personnaliser l'application et tes statistiques</td><td>Exécution du contrat</td></tr>
+<tr><td><strong>Données cartographiques téléchargées</strong></td><td>Tuiles de carte (OpenStreetMap) mises en cache, ways/routes OSM téléchargés pour l'alignement hors-ligne, zones téléchargées</td><td>Carte et alignement sur routes/sentiers hors-ligne</td><td>Exécution du contrat (intérêt légitime : fonctionnement hors-ligne)</td></tr>
+<tr><td><strong>Photo de galerie (optionnelle)</strong></td><td>Une photo choisie par toi dans ta galerie, uniquement pour le fond de la fiche de partage</td><td>Personnaliser l'image de partage</td><td>Consentement (sélection explicite dans l'app)</td></tr>
+<tr><td><strong>Identifiants techniques</strong></td><td>Identifiants aléatoires (UUID) des sorties/points/fantômes générés localement</td><td>Stockage et cohérence de la base locale</td><td>Exécution du contrat</td></tr>
+</table>
+
+<p><strong>Nous ne collectons pas :</strong> nom, adresse, e-mail, numéro de téléphone, compte utilisateur, identifiant publicitaire, données de navigation, journaux d'utilisation, adresse IP (aucun serveur ne les reçoit de notre part), données de contacts, photos (sauf choix explicite ci-dessus), données de paiement.</p>
+
+<h2>3. Permissions demandées et pourquoi</h2>
+<table>
+<tr><th>Permission (Android / iOS)</th><th>Utilisation dans Runium</th></tr>
+<tr><td>Localisation précise, arrière-plan (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code> / <code>NSLocationAlways…</code>)</td><td>Suivi GPS pendant l'enregistrement, y compris écran éteint (service foreground Android / tâche de fond iOS)</td></tr>
+<tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Notification persistante du service de suivi en cours (aucun contenu marketing)</td></tr>
+<tr><td>Bluetooth (<code>BLUETOOTH_*</code> / <code>NSBluetooth…</code>)</td><td>Appairage avec un capteur de fréquence cardiaque</td></tr>
+<tr><td>Capteurs de mouvement (<code>NSMotionUsageDescription</code>)</td><td>Cadence (pas/min) estimée depuis l'accéléromètre</td></tr>
+<tr><td>Internet (<code>INTERNET</code>)</td><td>Téléchargement des tuiles de carte et des données cartographiques publiques (voir §4)</td></tr>
+</table>
+
+<h2>4. Connexions réseau (les seules)</h2>
+<p>Runium ne communique avec <strong>aucun serveur de l'éditeur</strong>. Les seules connexions sortantes possibles sont :</p>
+<ul>
+<li><strong>Tuiles de carte OpenStreetMap</strong> (<code>tile.openstreetmap.org</code> et miroirs équivalents) : seules les coordonnées des tuiles visibles (niveau de zoom + tuile x/y) sont transmises, jamais le tracé complet. Ces tuiles sont mises en cache localement pour le mode hors-ligne. Politique OSM : https://osmfoundation.org/wiki/Privacy_Policy</li>
+<li><strong>Overpass API</strong> (ex. <code>overpass-api.de</code>) : uniquement si tu demandes l'alignement d'une course sur les routes et que la zone n'est pas déjà en cache local — la requête contient uniquement la <strong>boîte englobante</strong> (bbox) de ta zone de course, jamais ton historique complet.</li>
+<li><strong>Serveur OSRM public</strong> (itinéraire routier en ligne) : uniquement en secours de l'alignement si aucune route locale n'est disponible — la requête peut contenir des points de ton tracé. Tu peux éviter cela en téléchargeant d'abord la zone hors-ligne.</li>
+</ul>
+<p>Ces fournisseurs tiers reçoivent au maximum des coordonnées géographiques de tuiles/zones. Ils ne reçoivent <strong>jamais</strong> de compte, d'identifiant, ni de données de santé. Aucun cookie, aucun identifiant publicitaire n'est utilisé.</p>
+
+<h2>5. Partage de données</h2>
+<ul>
+<li><strong>Aucun partage automatique.</strong> Rien n'est envoyé à des tiers sans action de ta part.</li>
+<li><strong>Partage volontaire :</strong> l'export GPX / la fiche de partage (image PNG) écrivent un fichier local, puis ouvrent <em>ton</em> application de partage (messagerie, e-mail, cloud…) via le partage système. C'est alors cette application qui traite les données selon sa propre politique.</li>
+<li><strong>Zones de confidentialité :</strong> avant tout export ou partage, Runium masque (snap au centre de la zone) les points situés dans tes zones privées et peut rogner le début/fin de trace selon tes réglages. Les données brutes restent sur l'appareil.</li>
+<li><strong>Sauvegarde/restauration :</strong> l'export de sauvegarde crée un fichier local que tu choisis d'envoyer où tu veux (ex. ton propre cloud) ; la restauration le réimporte. Aucun envoi automatique.</li>
+</ul>
+
+<h2>6. Stockage, sécurité et durée de conservation</h2>
+<ul>
+<li>Les données sont conservées <strong>uniquement sur ton appareil</strong>, dans le stockage privé de l'application, protégé par le chiffrement au repos du système (Android Keystore / iOS Data Protection).</li>
+<li>Durée de conservation : <strong>tant que l'application est installée</strong> et que tu ne suppres pas les données. Tu peux supprimer une sortie à tout moment dans l'app (avec annulation possible 5 secondes), vider/restaurer la base via la sauvegarde, ou tout effacer en désinstallant l'application.</li>
+<li>Nous appliquons des mesures techniques appropriées (stockage sandboxé, aucune donnée en clair côté réseau, code audité) ; la sécurité dépend aussi de ton appareil (verrouillage, mises à jour système).</li>
+</ul>
+
+<h2>7. Transferts internationaux</h2>
+<p>Aucun transfert de tes données personnelles hors de ton appareil n'est effectué par l'éditeur. Les seules communications réseau (§4) envoient des coordonnées de tuiles/zones à des serveurs cartographiques situés dans l'UE ou ailleurs, conformément à leurs propres politiques (OSM/Overpass/OSRM). Aucun transfert de données de santé ou de traces complètes n'a lieu.</p>
+
+<h2>8. Applications tierces et SDK</h2>
+<p>Runium n'intègre <strong>aucun SDK publicitaire, aucun SDK d'analytics, aucun réseau social, aucun traceur</strong>. Les bibliothèques utilisées (géolocalisation, carte, base de données locale, Bluetooth) fonctionnent localement et ne collectent rien pour le compte de tiers.</p>
+
+<h2>9. Enfants</h2>
+<p>Runium ne s'adresse pas aux enfants de moins de 13 ans (16 ans selon les législations locales applicables) et ne collecte sciemment aucune donnée d'enfants. Si tu penses qu'un enfant a utilisé l'application, contacte-nous pour que nous t'aidions à supprimer les données concernées (elles se trouvent uniquement sur l'appareil de l'enfant).</p>
+
+<h2>10. Tes droits (RGPD)</h2>
+<p>Conformément au RGPD, tu disposes des droits suivants, que tu peux exercer <strong>directement dans l'application</strong> puisque toutes les données sont locales :</p>
+<ul>
+<li><strong>Droit d'accès et de portabilité :</strong> exporter toutes tes sorties en GPX ou la sauvegarde complète de la base (fichier local) ;</li>
+<li><strong>Droit de rectification :</strong> renommer/éditer tes sorties et réglages ;</li>
+<li><strong>Droit à l'effacement :</strong> supprimer une sortie dans l'app ou tout effacer en désinstallant ;</li>
+<li><strong>Droit d'opposition et de retrait du consentement :</strong> refuser/retirer les permissions (localisation, Bluetooth, notifications) dans les réglages de l'appareil ; l'app t'avertit si une fonction devient indisponible ;</li>
+<li><strong>Droit de limitation :</strong> utiliser l'app hors-ligne (mode avion) après téléchargement des tuiles.</li>
+</ul>
+<p>Pour toute demande complémentaire : <code>[E-MAIL DE CONTACT]</code>. Tu as également le droit d'introduire une réclamation auprès de l'autorité de contrôle compétente (en Belgique : l'Autorité de protection des données, www.apd-gba.be ; en France : la CNIL, www.cnil.fr).</p>
+
+<h2>11. Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique (par ex. en cas de nouvelle fonctionnalité). La version en vigueur est toujours celle publiée avec l'application et sur cette page, avec sa date de dernière mise à jour. En cas de changement substantiel, l'application t'en informera lors de la prochaine mise à jour.</p>
+
+<h2>12. Contact</h2>
+<p>Éditeur : Ibralium — Application Runium (<code>com.ibralium.runium</code>)<br>
+E-mail : <code>[ADRESSE E-MAIL DE CONTACT À COMPLÉTER]</code><br>
+Adresse postale : <code>[ADRESSE POSTALE À COMPLÉTER]</code></p>
+
+<footer>Runium — application de suivi sportif 100 % hors-ligne. Aucune donnée personnelle ne quitte ton appareil sans ton initiative. — Généré le 01/12/2026.</footer>
+</body>
+</html>
